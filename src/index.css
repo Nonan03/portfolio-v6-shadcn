@@ -1,0 +1,526 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+@import "shadcn/tailwind.css";
+
+/* The theme lives on <html data-theme="…">, so shadcn's `dark:` styles follow it */
+@custom-variant dark (&:where([data-theme="dark"], [data-theme="dark"] *));
+
+@theme inline {
+  --font-sans: "Space Grotesk", system-ui, sans-serif;
+  --font-heading: var(--font-sans);
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-brand: var(--brand);
+  --color-brand-2: var(--brand-2);
+  --radius-sm: calc(var(--radius) * 0.6);
+  --radius-md: calc(var(--radius) * 0.8);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) * 1.4);
+  --radius-2xl: calc(var(--radius) * 1.8);
+  --radius-3xl: calc(var(--radius) * 2.2);
+  --radius-4xl: calc(var(--radius) * 2.6);
+}
+
+/* [data-theme="light"] lets an element (the sunset disc) wear the light palette inside a dark page */
+:root, [data-theme="light"] {
+  color-scheme: light;
+  --background: oklch(1.0000 0 0);
+  --foreground: oklch(0.2138 0.0019 286.2347);
+  --card: oklch(1.0000 0 0);
+  --card-foreground: oklch(0.2138 0.0019 286.2347);
+  --popover: oklch(1.0000 0 0);
+  --popover-foreground: oklch(0.2138 0.0019 286.2347);
+  --primary: oklch(0.5140 0.2220 16.9350);
+  --primary-foreground: oklch(1.0000 0 0);
+  --secondary: oklch(1.0000 0 0);
+  --secondary-foreground: oklch(0.2138 0.0019 286.2347);
+  --muted: oklch(1.0000 0 0);
+  --muted-foreground: oklch(0.2918 0.0955 35.5857);
+  --accent: oklch(1.0000 0 0);
+  --accent-foreground: oklch(0.2138 0.0019 286.2347);
+  --destructive: oklch(0.9476 0.1334 125.6629);
+  --destructive-foreground: oklch(1.0000 0 0);
+  --border: oklch(0.9551 0 0);
+  --input: oklch(0.9551 0 0);
+  /* Ink, not light grey: drawn at 50% it is still 3.4:1 on white (WCAG 1.4.11) */
+  --ring: oklch(0.2138 0.0019 286.2347);
+  --chart-1: oklch(0.5512 0.2144 31.0579);
+  --chart-2: oklch(0.4883 0.1886 31.3139);
+  --chart-3: oklch(0.4530 0.1754 31.2228);
+  --chart-4: oklch(0.4285 0.1541 31.9804);
+  --chart-5: oklch(0.2918 0.0955 35.5857);
+  --sidebar: oklch(1.0000 0 0);
+  --sidebar-foreground: oklch(0.2138 0.0019 286.2347);
+  --sidebar-primary: oklch(0.2138 0.0019 286.2347);
+  --sidebar-primary-foreground: oklch(1.0000 0 0);
+  --sidebar-accent: oklch(1.0000 0 0);
+  --sidebar-accent-foreground: oklch(0.2138 0.0019 286.2347);
+  --sidebar-border: oklch(0.9551 0 0);
+  --sidebar-ring: oklch(0.2138 0.0019 286.2347);
+  --font-sans: Ubuntu, ui-sans-serif, sans-serif, system-ui;
+  --font-serif: ui-serif, Georgia, Cambria, "Times New Roman", Times, serif;
+  --font-mono: Fira Code, ui-monospace, monospace;
+  --radius: 0.625rem;
+  --shadow-x: 0;
+  --shadow-y: 1px;
+  --shadow-blur: 3px;
+  --shadow-spread: 0px;
+  --shadow-opacity: 0.1;
+  --shadow-color: oklch(0 0 0);
+  --shadow-2xs: 0 1px 3px 0px hsl(0 0% 0% / 0.05);
+  --shadow-xs: 0 1px 3px 0px hsl(0 0% 0% / 0.05);
+  --shadow-sm: 0 1px 3px 0px hsl(0 0% 0% / 0.10), 0 1px 2px -1px hsl(0 0% 0% / 0.10);
+  --shadow: 0 1px 3px 0px hsl(0 0% 0% / 0.10), 0 1px 2px -1px hsl(0 0% 0% / 0.10);
+  --shadow-md: 0 1px 3px 0px hsl(0 0% 0% / 0.10), 0 2px 4px -1px hsl(0 0% 0% / 0.10);
+  --shadow-lg: 0 1px 3px 0px hsl(0 0% 0% / 0.10), 0 4px 6px -1px hsl(0 0% 0% / 0.10);
+  --shadow-xl: 0 1px 3px 0px hsl(0 0% 0% / 0.10), 0 8px 10px -1px hsl(0 0% 0% / 0.10);
+  --shadow-2xl: 0 1px 3px 0px hsl(0 0% 0% / 0.25);
+  --tracking-normal: 0.025em;
+  --spacing: 0.25rem;
+
+  /* Site tokens read by the custom CSS below and by DotField.jsx (hex only) */
+  --brand: var(--primary);
+  --brand-2: var(--foreground);
+  --surface: color-mix(in oklch, var(--background) 78%, transparent);
+  --row-hover: color-mix(in oklch, var(--foreground) 5%, transparent);
+  --dot-a: #c70036;
+  --dot-b: #19191a;
+  --dot-strength: 0.75;
+}
+
+[data-theme="dark"] {
+  color-scheme: dark;
+  /* Night palette: neutrals warmed toward the crimson (hue 20), one step lighter per layer of depth */
+  --background: oklch(0.165 0.006 20);
+  --foreground: oklch(0.935 0.008 30);
+  --card: oklch(0.2 0.008 20);
+  --card-foreground: oklch(0.935 0.008 30);
+  --popover: oklch(0.235 0.009 20);
+  --popover-foreground: oklch(0.935 0.008 30);
+  --primary: oklch(0.55 0.19 18);
+  --primary-foreground: oklch(0.985 0.004 30);
+  --secondary: oklch(0.25 0.009 20);
+  --secondary-foreground: oklch(0.935 0.008 30);
+  --muted: oklch(0.25 0.009 20);
+  --muted-foreground: oklch(0.72 0.014 30);
+  --accent: oklch(0.27 0.01 20);
+  --accent-foreground: oklch(0.935 0.008 30);
+  --destructive: oklch(0.8355 0.1160 62.6372);
+  --destructive-foreground: oklch(1.0000 0 0);
+  --border: oklch(0.29 0.009 20);
+  --input: oklch(0.32 0.009 20);
+  --ring: oklch(0.62 0.13 18);
+  --chart-1: oklch(0.7624 0.1263 284.5224);
+  --chart-2: oklch(0.5409 0.2441 279.9016);
+  --chart-3: oklch(0.5005 0.2584 280.2923);
+  --chart-4: oklch(0.4601 0.2616 278.9429);
+  --chart-5: oklch(0.4137 0.2101 285.2622);
+  --sidebar: oklch(0.2138 0.0019 286.2347);
+  --sidebar-foreground: oklch(1.0000 0 0);
+  --sidebar-primary: oklch(0.4728 0.2680 280.4991);
+  --sidebar-primary-foreground: oklch(1.0000 0 0);
+  --sidebar-accent: oklch(0.2768 0 0);
+  --sidebar-accent-foreground: oklch(1.0000 0 0);
+  --sidebar-border: oklch(0.2850 0 0);
+  --sidebar-ring: oklch(0.4532 0 0);
+  --font-sans: Ubuntu, ui-sans-serif, sans-serif, system-ui;
+  --font-serif: ui-serif, Georgia, Cambria, "Times New Roman", Times, serif;
+  --font-mono: Fira Code, ui-monospace, monospace;
+  --radius: 0.625rem;
+
+  /* Dark primary is near-white, so the brand accent gets its own lifted crimson */
+  --brand: oklch(0.70 0.17 16.935);
+  --brand-2: var(--foreground);
+  --surface: color-mix(in oklch, var(--background) 78%, transparent);
+  --row-hover: color-mix(in oklch, var(--foreground) 6%, transparent);
+  --dot-a: #f56b78;
+  --dot-b: #eee4da;
+  --dot-strength: 1;
+  --shadow-x: 0;
+  --shadow-y: 1px;
+  --shadow-blur: 3px;
+  --shadow-spread: 0px;
+  --shadow-opacity: 0.1;
+  --shadow-color: oklch(0 0 0);
+  --shadow-2xs: 0 1px 3px 0px hsl(0 0% 0% / 0.05);
+  --shadow-xs: 0 1px 3px 0px hsl(0 0% 0% / 0.05);
+  --shadow-sm: 0 1px 3px 0px hsl(0 0% 0% / 0.10), 0 1px 2px -1px hsl(0 0% 0% / 0.10);
+  --shadow: 0 1px 3px 0px hsl(0 0% 0% / 0.10), 0 1px 2px -1px hsl(0 0% 0% / 0.10);
+  --shadow-md: 0 1px 3px 0px hsl(0 0% 0% / 0.10), 0 2px 4px -1px hsl(0 0% 0% / 0.10);
+  --shadow-lg: 0 1px 3px 0px hsl(0 0% 0% / 0.10), 0 4px 6px -1px hsl(0 0% 0% / 0.10);
+  --shadow-xl: 0 1px 3px 0px hsl(0 0% 0% / 0.10), 0 8px 10px -1px hsl(0 0% 0% / 0.10);
+  --shadow-2xl: 0 1px 3px 0px hsl(0 0% 0% / 0.25);
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-surface-hover: var(--row-hover);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-ring: var(--sidebar-ring);
+
+  --font-sans: var(--font-sans);
+  --font-mono: var(--font-mono);
+  --font-serif: var(--font-serif);
+
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+
+  --shadow-2xs: var(--shadow-2xs);
+  --shadow-xs: var(--shadow-xs);
+  --shadow-sm: var(--shadow-sm);
+  --shadow: var(--shadow);
+  --shadow-md: var(--shadow-md);
+  --shadow-lg: var(--shadow-lg);
+  --shadow-xl: var(--shadow-xl);
+  --shadow-2xl: var(--shadow-2xl);
+
+  --tracking-tighter: calc(var(--tracking-normal) - 0.05em);
+  --tracking-tight: calc(var(--tracking-normal) - 0.025em);
+  --tracking-normal: var(--tracking-normal);
+  --tracking-wide: calc(var(--tracking-normal) + 0.025em);
+  --tracking-wider: calc(var(--tracking-normal) + 0.05em);
+  --tracking-widest: calc(var(--tracking-normal) + 0.1em);
+}
+
+/* Arabic: Latin text keeps its fonts; Arabic letters fall through to IBM Plex Sans Arabic.
+   Unlayered like the theme tokens above, and more specific than [data-theme], so it wins. */
+html[lang="ar"] {
+  --font-sans: Ubuntu, "IBM Plex Sans Arabic", ui-sans-serif, sans-serif;
+  --font-mono: "Fira Code", "IBM Plex Sans Arabic", ui-monospace, monospace;
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  body {
+    @apply bg-background text-foreground;
+    letter-spacing: var(--tracking-normal);
+  }
+}
+
+@layer base {
+  * { @apply border-border outline-ring/50; }
+
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 96px; /* nav links and focused items land below the floating bar */
+    scroll-padding-bottom: 24px;
+    @apply font-sans;
+  }
+  /* Keyboard users: no smooth glide, so a focused item is on screen at once (WCAG 2.4.11); set by App.jsx */
+  html.keyboard-nav {
+    scroll-behavior: auto !important; /* beats the inline "smooth" GSAP ScrollTrigger restores after each refresh */
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    min-height: 100dvh;
+    display: flex;
+    flex-direction: column;
+    overflow-x: hidden;
+    transition: background-color 0.35s ease, color 0.35s ease;
+  }
+
+  ::selection { background: color-mix(in srgb, var(--brand) 30%, transparent); color: var(--foreground); }
+
+  /* React mount point: let body flex layout apply to its children */
+  #root { display: contents; }
+}
+
+/* Custom pieces that have no shadcn equivalent. Kept in the components layer so utilities still win. */
+@layer components {
+  .skip {
+    position: absolute;
+    inset-inline-start: 16px;
+    top: -60px;
+    z-index: 60;
+    padding: 10px 16px;
+    border-radius: 8px;
+    background: var(--foreground);
+    color: var(--background);
+  }
+  .skip:focus { top: 16px; }
+
+  /* ---------- Dot field ---------- */
+  #field {
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    z-index: 0;
+  }
+  /* Arabic reads right to left, so the map swaps sides: the land and lights sit on the left, clear of the text */
+  html[dir="rtl"] #field { transform: scaleX(-1); }
+
+  /* ---------- Floating bar ---------- */
+  .bar {
+    position: fixed;
+    top: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 40;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    padding-block: 4px;
+    padding-inline: 18px 4px;
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    background: var(--surface);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    box-shadow: 0 8px 24px -12px rgba(0, 0, 0, 0.35);
+  }
+
+  .dock-highlight {
+    position: absolute;
+    top: 50%;
+    left: 0;
+    height: 36px;
+    width: 0;
+    border-radius: 9px;
+    background: var(--row-hover);
+    border: 1px solid var(--border);
+    opacity: 0;
+    pointer-events: none;
+    transform: translate(0, -50%);
+    transition: transform 0.35s var(--ease-out), width 0.35s var(--ease-out), opacity 0.2s ease;
+  }
+
+  /* ---------- Layout ---------- */
+  .section {
+    max-width: 1400px;
+    width: 100%;
+    margin: 0 auto;
+    padding-left: clamp(24px, 6vw, 96px);
+    padding-right: clamp(24px, 6vw, 96px);
+  }
+
+  .section-block { padding-top: 120px; padding-bottom: 40px; }
+
+  .label {
+    font-family: var(--font-mono);
+    font-size: 0.78rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--brand);
+    margin-bottom: 28px;
+  }
+
+  .lead {
+    font-size: clamp(1.3rem, 2.4vw, 1.9rem);
+    line-height: 1.45;
+    max-width: 34ch;
+    text-wrap: pretty;
+  }
+
+  /* ---------- Hero ---------- */
+  .hero {
+    min-height: 100dvh;
+    display: grid;
+    grid-template-columns: minmax(0, 46rem);
+    align-content: center;
+    padding-top: 120px;
+    padding-bottom: 56px;
+  }
+
+  .name {
+    font-size: clamp(3.2rem, 8vw, 6rem);
+    line-height: 0.95;
+    font-weight: 700;
+    letter-spacing: -0.03em;
+    text-transform: uppercase;
+  }
+
+  /* ---------- Metadata strip ---------- */
+  .meta {
+    position: relative;
+    z-index: 1;
+    display: grid;
+    grid-template-columns: repeat(3, auto);
+    justify-content: space-between;
+    gap: 16px 32px;
+    padding: 18px clamp(24px, 6vw, 96px) 24px;
+    border-top: 1px solid var(--border);
+    font-family: var(--font-mono);
+    font-size: 0.75rem;
+  }
+  .meta div { display: flex; flex-direction: column; gap: 4px; }
+  .meta-k { color: var(--muted-foreground); text-transform: uppercase; letter-spacing: 0.06em; }
+  .meta-v { color: var(--foreground); font-variant-numeric: tabular-nums; }
+
+  /* ---------- Night mode ---------- */
+  /* Big lead paragraphs step down so the name stays the loudest thing */
+  [data-theme="dark"] .lead { color: oklch(0.84 0.01 30); }
+
+
+  /* Name letters: GSAP moves each one (Hero.jsx); inline-block keeps the line intact */
+  .name-char { display: inline-block; }
+  /* Each word is a row of pieces: flex keeps them tight (Arabic pieces touch and join),
+     and perspective gives the flip its depth (Hero.jsx) */
+  .name-line { display: inline-flex; perspective: 800px; }
+  .name-line .name-char { transform-origin: 50% 100%; }
+
+  /* ---------- Preloader: the NE. mark assembles from dots ---------- */
+  .preloader {
+    position: fixed;
+    inset: 0;
+    z-index: 200;
+    display: grid;
+    place-items: center;
+    background: var(--background);
+    transition: opacity 0.55s cubic-bezier(0.22, 1, 0.36, 1), visibility 0.55s;
+  }
+  .preloader canvas { display: block; width: min(64vw, 340px); height: auto; transition: transform 0.55s cubic-bezier(0.22, 1, 0.36, 1); }
+  .preloader.is-leaving { opacity: 0; visibility: hidden; pointer-events: none; }
+  .preloader.is-leaving canvas { transform: scale(1.08); }
+  html.preloading { overflow: hidden; }
+  html.preloading .reveal { animation-play-state: paused; }
+
+  /* ---------- Arabic (html[lang="ar"], set by src/i18n.jsx) ---------- */
+  /* Font tokens for Arabic live outside the layers, next to the theme tokens (search html[lang="ar"]) */
+  /* Spaced letters break Arabic joins; Arabic also needs taller lines than the Latin display setting */
+  html[lang="ar"] body, html[lang="ar"] body * { letter-spacing: 0 !important; }
+  html[lang="ar"] .name { line-height: 1.3; }
+  html[lang="ar"] .lead { line-height: 1.7; }
+  .lang-ar-glyph { font-family: "IBM Plex Sans Arabic", sans-serif; line-height: 1; }
+
+  /* ---------- Dot-text section titles (real text through a dot mask, WCAG 1.4.5) ---------- */
+  /* Sizes are in em, so the dots grow with the text when a visitor zooms or enlarges text */
+  .dot-text {
+    /* Same physical dot size and spacing as the old SVG board: ~3.7px apart, ~2.7px across */
+    --pitch: 0.11em;
+    --dot: 0.04em;
+    --grid: var(--pitch) var(--pitch);
+    display: inline-block;
+    min-width: 4.6em;
+    font-family: var(--font-mono);
+    font-weight: 800;
+    font-size: 2.1rem;
+    line-height: calc(var(--pitch) * 10);
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    /* The unlit grid behind the word */
+    background: radial-gradient(circle at center, color-mix(in oklab, var(--foreground) 9%, transparent) var(--dot), transparent calc(var(--dot) + 0.6px)) 0 0 / var(--grid);
+  }
+  .dot-word {
+    display: inline-block;
+    /* Extra room round the word, a whole number of dots so its holes line up with the grid behind:
+       accents and dots above and below the line (أ, ي) still land inside the mask */
+    padding: calc(var(--pitch) * 4);
+    margin: calc(var(--pitch) * -4);
+    color: var(--brand);
+    -webkit-mask: radial-gradient(circle at center, #000 var(--dot), transparent calc(var(--dot) + 0.6px)) 0 0 / var(--grid);
+    mask: radial-gradient(circle at center, #000 var(--dot), transparent calc(var(--dot) + 0.6px)) 0 0 / var(--grid);
+    /* Starts dark; the light-up opens it from the reading start. The negative insets leave room for accents that overhang. */
+    clip-path: inset(-0.5em 100% -0.5em -0.5em);
+  }
+  html[dir="rtl"] .dot-word { clip-path: inset(-0.5em -0.5em -0.5em 100%); }
+  .dot-word.lit { animation: dot-light 0.55s steps(14, end) forwards; }
+  @keyframes dot-light { to { clip-path: inset(-0.5em -0.5em -0.5em -0.5em); } }
+  html[lang="ar"] .dot-text { --pitch: 0.074em; --dot: 0.028em; font-family: "IBM Plex Sans Arabic", sans-serif; font-weight: 700; font-size: 3.1rem; line-height: calc(var(--pitch) * 19); min-width: 3.1em; padding-inline: var(--pitch); padding-bottom: calc(var(--pitch) * 4); }
+  /* Windows High Contrast and similar: drop the mask so the word is solid, in the system colours */
+  @media (forced-colors: active) {
+    .dot-text { background: none; }
+    .dot-word { -webkit-mask: none; mask: none; clip-path: none; color: CanvasText; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .dot-word, html[dir="rtl"] .dot-word { clip-path: none; animation: none; }
+  }
+
+  /* ---------- Dot-matrix section boards ---------- */
+  .board { display: block; height: 26px; width: auto; max-width: 100%; overflow: visible; }
+  .board-ar { height: 56px; } /* 15 rows at the same dot size as the 7-row Latin board */
+  .board circle { fill: var(--foreground); opacity: 0.08; transition: opacity 0.25s ease-out, fill 0.25s ease-out; }
+  .board circle.on { fill: var(--brand); opacity: 1; }
+
+  /* ---------- Sunset theme switch ---------- */
+  .sunset {
+    position: fixed;
+    z-index: 100;
+    border-radius: 50%;
+    background: var(--background);
+    box-shadow: 0 0 0 3px var(--brand), 0 0 0 10px color-mix(in oklch, var(--brand) 25%, transparent);
+    pointer-events: none;
+    transform: scale(0);
+    will-change: transform, opacity;
+  }
+  /* While the disc covers the screen, colors switch at once so nothing old shows through as it fades */
+  .theme-instant body, .theme-instant body * { transition: none !important; }
+
+  /* ---------- Entrance ---------- */
+  .reveal { animation: rise 0.8s var(--ease-out) backwards; }
+  .hero-text > .reveal:nth-child(2) { animation-delay: 0.08s; }
+  .hero-text > .reveal:nth-child(3) { animation-delay: 0.16s; }
+  .hero-text > .reveal:nth-child(4) { animation-delay: 0.24s; }
+  .hero-text > .reveal:nth-child(5) { animation-delay: 0.32s; }
+}
+
+@keyframes rise {
+  from { opacity: 0; transform: translateY(20px); }
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 900px) {
+  .hero { padding-top: 104px; min-height: 90dvh; }
+  .section-block { padding-top: 88px; }
+  .meta { grid-template-columns: 1fr 1fr; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+}

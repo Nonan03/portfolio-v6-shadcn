@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>WCAG fixes 1–3: before and after</title>
+<style>
+  :root { --red: #c70036; --green: #0a7d3b; --ink: #1d1d1f; --muted: #5b5b60; --line: #e3e3e6; }
+  * { box-sizing: border-box; }
+  body { margin: 0; padding: 40px; font: 16px/1.5 system-ui, "Segoe UI", sans-serif; color: var(--ink); background: #f6f6f7; }
+  h1 { margin: 0 0 4px; font-size: 28px; }
+  .sub { margin: 0 0 28px; color: var(--muted); }
+  table { width: 100%; border-collapse: collapse; background: #fff; border: 1px solid var(--line); table-layout: fixed; }
+  th, td { padding: 18px; border-bottom: 1px solid var(--line); vertical-align: top; text-align: left; }
+  th { background: var(--ink); color: #fff; font-size: 14px; }
+  th:first-child, td:first-child { width: 24%; }
+  .crit { font-weight: 700; font-size: 17px; }
+  .problem { margin: 6px 0 10px; color: var(--muted); font-size: 14px; }
+  .fix { font-size: 14px; } .fix code { background: #f0f0f2; padding: 1px 5px; border-radius: 4px; font-size: 13px; }
+  .tag { display: inline-block; margin-bottom: 8px; padding: 2px 10px; border-radius: 6px; font: 700 13px system-ui; color: #fff; }
+  .tag.before { background: var(--red); } .tag.after { background: var(--green); }
+  img { display: block; width: 100%; border: 1px solid var(--line); border-radius: 8px; }
+  .note { font-size: 13px; color: var(--muted); margin-top: 8px; }
+</style>
+</head>
+<body>
+<h1>WCAG fixes 1–3: before and after</h1>
+<p class="sub">Light mode, English, 1280 × 800. Taken on 2026-12-05 with <code>wcag-audit/shoot-123.mjs</code>.</p>
+<table>
+  <thead><tr><th>Fix</th><th>Before</th><th>After</th></tr></thead>
+  <tbody>
+    <tr>
+      <td><div class="crit">1. 1.4.11 Non-text Contrast</div>
+        <p class="problem">The keyboard focus ring in light mode was light grey: 2.35:1 on white, and it needs 3:1.</p>
+        <p class="fix">The light-mode <code>--ring</code> colour is now dark ink, so the ring measures 3.4:1 even at the 50% strength the buttons use (<code>index.css</code>).</p></td>
+      <td><span class="tag before">BEFORE</span><img src="fixes-123/1-before.png" alt="Focus ring before: faint light grey"><p class="note">Ring is pale grey and hard to see.</p></td>
+      <td><span class="tag after">AFTER</span><img src="fixes-123/1-after.png" alt="Focus ring after: clear dark grey"><p class="note">Ring is clearly visible.</p></td>
+    </tr>
+    <tr>
+      <td><div class="crit">2. 2.2.2 Pause, Stop, Hide</div>
+        <p class="problem">The "Night in Benghazi" dot background moved forever next to the content, with no way to stop it.</p>
+        <p class="fix">It now plays for 5 seconds once the preloader has gone, then rests on a still, lit frame. Moving the mouse wakes it for under a second (motion the visitor starts is allowed), then it rests again. No button needed. (<code>DotField.jsx</code>)</p>
+        <p class="note">Tested: moving at 1 s, still at 6 s, wakes on mouse move, still again when the mouse stops. Pictures: two frames 1 s apart, 8–10 s after the page appears; every pixel that changed is painted red.</p></td>
+      <td><span class="tag before">BEFORE</span><img src="fixes-123/2-before.png" alt="Before: dot field covered in red, still moving"><p class="note">5,245 pixels changed: still moving.</p></td>
+      <td><span class="tag after">AFTER</span><img src="fixes-123/2-after.png" alt="After: no red, the field is still"><p class="note">0 pixels changed: still.</p></td>
+    </tr>
+    <tr>
+      <td><div class="crit">3. 1.4.5 Images of Text</div>
+        <p class="problem">The section titles were pictures made of SVG dots, so people couldn't enlarge, select or restyle the words.</p>
+        <p class="fix">They are now real words in a bold font, shown through a grid of round holes (a CSS mask), so the LED look stays. They grow with text size, can be selected and translated, turn solid in Windows High Contrast, and still light up column by column. Arabic works too. (<code>DotText.jsx</code>, <code>.dot-text</code> in <code>index.css</code>)</p>
+        <p class="note">Tested: the headings contain no pictures, the words are About / Work / Contact, they are exactly twice as tall at 200% text size, and hovering a project still changes the Work title.</p></td>
+      <td><span class="tag before">BEFORE</span><img src="fixes-123/3-before-en-light-about.png" alt="About title before: SVG dots"><img style="margin-top:8px" src="fixes-123/3-before-ar-light-work.png" alt="Arabic Work title before"></td>
+      <td><span class="tag after">AFTER</span><img src="fixes-123/3-after-en-light-about.png" alt="About title after: real text through dots"><img style="margin-top:8px" src="fixes-123/3-after-ar-light-work.png" alt="Arabic Work title after"></td>
+    </tr>
+  </tbody>
+</table>
+</body>
+</html>

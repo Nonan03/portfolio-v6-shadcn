@@ -1,0 +1,818 @@
+{
+  "base": "http://localhost:4173",
+  "date": "2026-12-05T16:54:18.034Z",
+  "wait": 5000,
+  "pages": [
+    {
+      "path": "/?lang=en",
+      "title": "Nour Elfitouri — Freelance Software Engineer",
+      "lang": "en",
+      "dir": "ltr",
+      "hasMain": true,
+      "headings": [
+        "h1 NOUR ELFITOURI N O U R E L F I T O U R I",
+        "h2 ABOUT ABOUT",
+        "h3 What I work with",
+        "h2 WORK WORK",
+        "h2 CONTACT CONTACT"
+      ],
+      "links": [
+        {
+          "text": "Skip to content",
+          "name": null,
+          "href": "#main"
+        },
+        {
+          "text": "NE . Nour Elfitouri, back to top",
+          "name": null,
+          "href": "#index"
+        },
+        {
+          "text": "Index",
+          "name": null,
+          "href": "#index"
+        },
+        {
+          "text": "About",
+          "name": null,
+          "href": "#about"
+        },
+        {
+          "text": "Work",
+          "name": null,
+          "href": "#work"
+        },
+        {
+          "text": "Contact",
+          "name": null,
+          "href": "#contact"
+        },
+        {
+          "text": "Contact me via email",
+          "name": null,
+          "href": "mailto:nouranas852@gmail.com?subject=A%20project%20for%20my%20company"
+        },
+        {
+          "text": "Visit ieco.com.ly",
+          "name": null,
+          "href": "https://ieco.com.ly"
+        },
+        {
+          "text": "Visit treco-libya.com",
+          "name": null,
+          "href": "https://www.treco-libya.com"
+        },
+        {
+          "text": "Message me on WhatsApp",
+          "name": null,
+          "href": "https://wa.me/218928242311?text=Hi%20Nour%2C%20I'd%20like%20to%20talk%20about%20a%20project."
+        }
+      ],
+      "images": [],
+      "inputs": [],
+      "media": [],
+      "hover": [
+        {
+          "title": "Switch to dark mode",
+          "html": "<button type=\"button\" aria-label=\"Switch to dark mode\" title=\"Switch to dark mode\" class=\"p-2 text-muted-foreground hove"
+        }
+      ],
+      "nav": [
+        "NE . Nour Elfitouri, back to top -> /",
+        "Index -> /",
+        "About -> /",
+        "Work -> /",
+        "Contact -> /"
+      ],
+      "help": [
+        {
+          "text": "Contact",
+          "href": "#contact",
+          "in": "header"
+        },
+        {
+          "text": "Contact me via email",
+          "href": "mailto:nouranas852@gmail.com?subject=A%20project%20for%20my%20company",
+          "in": "body"
+        }
+      ],
+      "labelInName": [],
+      "axe": {
+        "violations": [
+          {
+            "rule": "color-contrast",
+            "impact": "serious",
+            "help": "Elements must meet minimum color contrast ratio thresholds",
+            "criteria": [
+              "1.4.3"
+            ],
+            "modes": [
+              "desktop-light"
+            ],
+            "nodes": [
+              {
+                "target": "li[data-reveal=\"true\"]:nth-child(8) > .h-7.text-\\[0\\.85rem\\].border-border",
+                "html": "<span data-slot=\"badge\" data-variant=\"outline\" class=\"group/badge inline-f...\" dir=\"ltr\">",
+                "why": "  Element has insufficient color contrast of 4.17 (foreground color: #7c7c7c, background color: #ffffff, font size: 10.2pt (13.6px), font weight: normal). Expected contrast ratio of 4.5:1"
+              }
+            ]
+          }
+        ],
+        "needsReview": [
+          {
+            "rule": "color-contrast",
+            "impact": "serious",
+            "help": "Elements must meet minimum color contrast ratio thresholds",
+            "criteria": [
+              "1.4.3"
+            ],
+            "modes": [
+              "phone-light",
+              "phone-dark",
+              "desktop-light"
+            ],
+            "nodes": [
+              {
+                "target": ".-mx-1\\.5",
+                "html": "<a class=\"-mx-1.5 hidden min-h-11 items-center px-1.5 text-lg font-bold tracking-wider text-foreground min-[360px]:inline-flex\" href=\"#index\">NE<span class=\"tex",
+                "why": "  Element's background color could not be determined because element contains an image node"
+              },
+              {
+                "target": ".lang-ar-glyph",
+                "html": "<span lang=\"ar\" class=\"lang-ar-glyph text-[1.15rem] font-bold\">ع</span>",
+                "why": "  Element content is too short to determine if it is actual text content"
+              },
+              {
+                "target": "#about-title > .dot-text[aria-hidden=\"true\"] > .lit.dot-word",
+                "html": "<span class=\"dot-word lit\">About</span>",
+                "why": "  Element's background color could not be determined due to a background gradient"
+              },
+              {
+                "target": "#work-title > .dot-text[aria-hidden=\"true\"] > .lit.dot-word",
+                "html": "<span class=\"dot-word lit\">Work</span>",
+                "why": "  Element's background color could not be determined due to a background gradient"
+              },
+              {
+                "target": "a[aria-current=\"page\"]",
+                "html": "<a data-slot=\"navigation-menu-link\" href=\"#index\" class=\"flex items-center ga...\" data-active=\"\" aria-current=\"page\">",
+                "why": "  Element's background color could not be determined because element contains an image node"
+              },
+              {
+                "target": "a[href$=\"#about\"]",
+                "html": "<a data-slot=\"navigation-menu-link\" href=\"#about\" class=\"flex items-center ga...\">",
+                "why": "  Element's background color could not be determined because element contains an image node"
+              },
+              {
+                "target": "a[href$=\"#work\"]",
+                "html": "<a data-slot=\"navigation-menu-link\" href=\"#work\" class=\"flex items-center ga...\">",
+                "why": "  Element's background color could not be determined because element contains an image node"
+              },
+              {
+                "target": "a[href$=\"#contact\"]",
+                "html": "<a data-slot=\"navigation-menu-link\" href=\"#contact\" class=\"flex items-center ga...\">",
+                "why": "  Element's background color could not be determined because element contains an image node"
+              },
+              {
+                "target": "#about-title > .dot-text[aria-hidden=\"true\"] > .dot-word.lit",
+                "html": "<span class=\"dot-word lit\">About</span>",
+                "why": "  Element's background color could not be determined due to a background gradient"
+              },
+              {
+                "target": "#work-title > .dot-text[aria-hidden=\"true\"] > .dot-word.lit",
+                "html": "<span class=\"dot-word lit\">Work</span>",
+                "why": "  Element's background color could not be determined due to a background gradient"
+              }
+            ]
+          }
+        ]
+      },
+      "keyboard": {
+        "stops": [
+          {
+            "n": 1,
+            "tag": "a",
+            "role": null,
+            "text": "Skip to content",
+            "href": "#main",
+            "rect": {
+              "x": 16,
+              "y": 16,
+              "w": 148,
+              "h": 44
+            },
+            "shot": "wcag-audit\\shots\\lang-en-tab-001.png"
+          },
+          {
+            "n": 2,
+            "tag": "a",
+            "role": null,
+            "text": "NE . Nour Elfitouri, back to top",
+            "href": "#index",
+            "rect": {
+              "x": 419,
+              "y": 26,
+              "w": 45,
+              "h": 44
+            },
+            "shot": "wcag-audit\\shots\\lang-en-tab-002.png"
+          },
+          {
+            "n": 3,
+            "tag": "a",
+            "role": null,
+            "text": "Index",
+            "href": "#index",
+            "rect": {
+              "x": 483,
+              "y": 25,
+              "w": 64,
+              "h": 46
+            },
+            "shot": "wcag-audit\\shots\\lang-en-tab-003.png"
+          },
+          {
+            "n": 4,
+            "tag": "a",
+            "role": null,
+            "text": "About",
+            "href": "#about",
+            "rect": {
+              "x": 547,
+              "y": 25,
+              "w": 68,
+              "h": 46
+            },
+            "shot": "wcag-audit\\shots\\lang-en-tab-004.png"
+          },
+          {
+            "n": 5,
+            "tag": "a",
+            "role": null,
+            "text": "Work",
+            "href": "#work",
+            "rect": {
+              "x": 615,
+              "y": 25,
+              "w": 62,
+              "h": 46
+            },
+            "shot": "wcag-audit\\shots\\lang-en-tab-005.png"
+          },
+          {
+            "n": 6,
+            "tag": "a",
+            "role": null,
+            "text": "Contact",
+            "href": "#contact",
+            "rect": {
+              "x": 677,
+              "y": 25,
+              "w": 81,
+              "h": 46
+            },
+            "shot": "wcag-audit\\shots\\lang-en-tab-006.png"
+          },
+          {
+            "n": 7,
+            "tag": "button",
+            "role": null,
+            "text": "ع التبديل إلى العربية",
+            "href": null,
+            "rect": {
+              "x": 783,
+              "y": 26,
+              "w": 44,
+              "h": 44
+            },
+            "shot": "wcag-audit\\shots\\lang-en-tab-007.png"
+          },
+          {
+            "n": 8,
+            "tag": "button",
+            "role": null,
+            "text": "Switch to dark mode",
+            "href": null,
+            "rect": {
+              "x": 833,
+              "y": 30,
+              "w": 36,
+              "h": 36
+            },
+            "shot": "wcag-audit\\shots\\lang-en-tab-008.png"
+          },
+          {
+            "n": 9,
+            "tag": "a",
+            "role": "button",
+            "text": "Contact me via email",
+            "href": "mailto:nouranas852@gmail.com?subject=A%20project%20for%20my%20company",
+            "rect": {
+              "x": 77,
+              "y": 615,
+              "w": 258,
+              "h": 59
+            },
+            "shot": "wcag-audit\\shots\\lang-en-tab-009.png"
+          },
+          {
+            "n": 10,
+            "tag": "button",
+            "role": "tab",
+            "text": "All 4",
+            "href": null,
+            "rect": {
+              "x": 82,
+              "y": 422,
+              "w": 67,
+              "h": 29
+            },
+            "shot": "wcag-audit\\shots\\lang-en-tab-010.png"
+          },
+          {
+            "n": 11,
+            "tag": "div",
+            "role": "tabpanel",
+            "text": "10.2026 IECO LIVE Company website presenting their services ",
+            "href": null,
+            "rect": {
+              "x": 77,
+              "y": 345,
+              "w": 1126,
+              "h": 430
+            },
+            "shot": "wcag-audit\\shots\\lang-en-tab-011.png"
+          },
+          {
+            "n": 12,
+            "tag": "a",
+            "role": "button",
+            "text": "Visit ieco.com.ly",
+            "href": "https://ieco.com.ly",
+            "rect": {
+              "x": 89,
+              "y": 537,
+              "w": 156,
+              "h": 32
+            },
+            "shot": "wcag-audit\\shots\\lang-en-tab-012.png"
+          },
+          {
+            "n": 13,
+            "tag": "a",
+            "role": "button",
+            "text": "Visit treco-libya.com",
+            "href": "https://www.treco-libya.com",
+            "rect": {
+              "x": 660,
+              "y": 537,
+              "w": 186,
+              "h": 32
+            },
+            "shot": "wcag-audit\\shots\\lang-en-tab-013.png"
+          },
+          {
+            "n": 14,
+            "tag": "a",
+            "role": "button",
+            "text": "Message me on WhatsApp",
+            "href": "https://wa.me/218928242311?text=Hi%20Nour%2C%20I'd%20like%20to%20talk%20about%20a%20project.",
+            "rect": {
+              "x": 77,
+              "y": 562,
+              "w": 301,
+              "h": 59
+            },
+            "shot": "wcag-audit\\shots\\lang-en-tab-014.png"
+          }
+        ],
+        "invisible": [],
+        "obscured": [],
+        "trap": null,
+        "navigated": null,
+        "unreachable": [],
+        "skipLink": true,
+        "firstStop": "a \"Skip to content\""
+      },
+      "targets": [],
+      "reflow": {
+        "sideways": false,
+        "scrollWidth": 320,
+        "offenders": [],
+        "textLength": 1431,
+        "rotateMessage": false,
+        "shot": "wcag-audit\\shots\\lang-en-320.png"
+      },
+      "zoom": {
+        "sideways": false,
+        "scrollWidth": 640,
+        "offenders": [],
+        "textLength": 1489,
+        "rotateMessage": false,
+        "shot": "wcag-audit\\shots\\lang-en-zoom200.png"
+      },
+      "orientation": {
+        "sideways": false,
+        "scrollWidth": 844,
+        "offenders": [],
+        "textLength": 1489,
+        "rotateMessage": false,
+        "shot": "wcag-audit\\shots\\lang-en-landscape.png"
+      },
+      "spacing": {
+        "clipped": [],
+        "shot": "wcag-audit\\shots\\lang-en-spacing.png"
+      }
+    },
+    {
+      "path": "/?lang=ar",
+      "title": "نور الفيتوري — مواقع وبرامج للشركات",
+      "lang": "ar",
+      "dir": "rtl",
+      "hasMain": true,
+      "headings": [
+        "h1 نور الفيتوري نـ ـو ر ا لـ ـفـ ـيـ ـتـ ـو ر ي",
+        "h2 نبذة نبذة",
+        "h3 الأدوات التي أعمل بها",
+        "h2 أعمالي أعمالي",
+        "h2 تواصل تواصل"
+      ],
+      "links": [
+        {
+          "text": "تخطَّ إلى المحتوى",
+          "name": null,
+          "href": "#main"
+        },
+        {
+          "text": "NE . نور الفيتوري، العودة إلى الأعلى",
+          "name": null,
+          "href": "#index"
+        },
+        {
+          "text": "الرئيسية",
+          "name": null,
+          "href": "#index"
+        },
+        {
+          "text": "نبذة",
+          "name": null,
+          "href": "#about"
+        },
+        {
+          "text": "أعمالي",
+          "name": null,
+          "href": "#work"
+        },
+        {
+          "text": "تواصل",
+          "name": null,
+          "href": "#contact"
+        },
+        {
+          "text": "راسلني عبر البريد الإلكتروني",
+          "name": null,
+          "href": "mailto:nouranas852@gmail.com?subject=%D9%85%D8%B4%D8%B1%D9%88%D8%B9%20%D9%84%D8%B4%D8%B1%D9%83%D8%AA%D9%8A"
+        },
+        {
+          "text": "زيارة ieco.com.ly",
+          "name": null,
+          "href": "https://ieco.com.ly"
+        },
+        {
+          "text": "زيارة treco-libya.com",
+          "name": null,
+          "href": "https://www.treco-libya.com"
+        },
+        {
+          "text": "راسلني على واتساب",
+          "name": null,
+          "href": "https://wa.me/218928242311?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%86%D9%88%D8%B1%D8%8C%20%D8%A3%D9%88%D8%AF%20%D8%A7%D9%84%D8%AA%D8%AD%D8%AF%D8%AB%20%D8%B9%D9%86%20%D9%85%D8%B4%D8%B1%D9%88%D8%B9."
+        }
+      ],
+      "images": [],
+      "inputs": [],
+      "media": [],
+      "hover": [
+        {
+          "title": "التبديل إلى الوضع الداكن",
+          "html": "<button type=\"button\" aria-label=\"التبديل إلى الوضع الداكن\" title=\"التبديل إلى الوضع الداكن\" class=\"p-2 text-muted-foreg"
+        }
+      ],
+      "nav": [
+        "NE . نور الفيتوري، العودة إلى الأعلى -> /",
+        "الرئيسية -> /",
+        "نبذة -> /",
+        "أعمالي -> /",
+        "تواصل -> /"
+      ],
+      "help": [
+        {
+          "text": "تواصل",
+          "href": "#contact",
+          "in": "header"
+        }
+      ],
+      "labelInName": [],
+      "axe": {
+        "violations": [
+          {
+            "rule": "color-contrast",
+            "impact": "serious",
+            "help": "Elements must meet minimum color contrast ratio thresholds",
+            "criteria": [
+              "1.4.3"
+            ],
+            "modes": [
+              "desktop-light"
+            ],
+            "nodes": [
+              {
+                "target": "li[data-reveal=\"true\"]:nth-child(8) > .h-7.text-\\[0\\.85rem\\].border-border",
+                "html": "<span data-slot=\"badge\" data-variant=\"outline\" class=\"group/badge inline-f...\" dir=\"ltr\">",
+                "why": "  Element has insufficient color contrast of 2.71 (foreground color: #9d9d9d, background color: #ffffff, font size: 10.2pt (13.6px), font weight: normal). Expected contrast ratio of 4.5:1"
+              }
+            ]
+          }
+        ],
+        "needsReview": [
+          {
+            "rule": "color-contrast",
+            "impact": "serious",
+            "help": "Elements must meet minimum color contrast ratio thresholds",
+            "criteria": [
+              "1.4.3"
+            ],
+            "modes": [
+              "phone-light",
+              "phone-dark",
+              "desktop-light"
+            ],
+            "nodes": [
+              {
+                "target": ".-mx-1\\.5",
+                "html": "<a class=\"-mx-1.5 hidden min-h-11 items-center px-1.5 text-lg font-bold tracking-wider text-foreground min-[360px]:inline-flex\" href=\"#index\">NE<span class=\"tex",
+                "why": "  Element's background color could not be determined because element contains an image node"
+              },
+              {
+                "target": ".text-\\[0\\.8rem\\]",
+                "html": "<span lang=\"en\" class=\"font-mono text-[0.8rem] font-medium\">EN</span>",
+                "why": "  Element's background color could not be determined because element contains an image node"
+              }
+            ]
+          }
+        ]
+      },
+      "keyboard": {
+        "stops": [
+          {
+            "n": 1,
+            "tag": "a",
+            "role": null,
+            "text": "تخطَّ إلى المحتوى",
+            "href": "#main",
+            "rect": {
+              "x": 1132,
+              "y": 16,
+              "w": 133,
+              "h": 44
+            },
+            "shot": "wcag-audit\\shots\\lang-ar-tab-001.png"
+          },
+          {
+            "n": 2,
+            "tag": "a",
+            "role": null,
+            "text": "NE . نور الفيتوري، العودة إلى الأعلى",
+            "href": "#index",
+            "rect": {
+              "x": 799,
+              "y": 26,
+              "w": 41,
+              "h": 44
+            },
+            "shot": "wcag-audit\\shots\\lang-ar-tab-002.png"
+          },
+          {
+            "n": 3,
+            "tag": "a",
+            "role": null,
+            "text": "الرئيسية",
+            "href": "#index",
+            "rect": {
+              "x": 711,
+              "y": 25,
+              "w": 69,
+              "h": 46
+            },
+            "shot": "wcag-audit\\shots\\lang-ar-tab-003.png"
+          },
+          {
+            "n": 4,
+            "tag": "a",
+            "role": null,
+            "text": "نبذة",
+            "href": "#about",
+            "rect": {
+              "x": 663,
+              "y": 25,
+              "w": 48,
+              "h": 46
+            },
+            "shot": "wcag-audit\\shots\\lang-ar-tab-004.png"
+          },
+          {
+            "n": 5,
+            "tag": "a",
+            "role": null,
+            "text": "أعمالي",
+            "href": "#work",
+            "rect": {
+              "x": 605,
+              "y": 25,
+              "w": 59,
+              "h": 46
+            },
+            "shot": "wcag-audit\\shots\\lang-ar-tab-005.png"
+          },
+          {
+            "n": 6,
+            "tag": "a",
+            "role": null,
+            "text": "تواصل",
+            "href": "#contact",
+            "rect": {
+              "x": 543,
+              "y": 25,
+              "w": 62,
+              "h": 46
+            },
+            "shot": "wcag-audit\\shots\\lang-ar-tab-006.png"
+          },
+          {
+            "n": 7,
+            "tag": "button",
+            "role": null,
+            "text": "EN Switch to English",
+            "href": null,
+            "rect": {
+              "x": 474,
+              "y": 26,
+              "w": 44,
+              "h": 44
+            },
+            "shot": "wcag-audit\\shots\\lang-ar-tab-007.png"
+          },
+          {
+            "n": 8,
+            "tag": "button",
+            "role": null,
+            "text": "التبديل إلى الوضع الداكن",
+            "href": null,
+            "rect": {
+              "x": 432,
+              "y": 30,
+              "w": 36,
+              "h": 36
+            },
+            "shot": "wcag-audit\\shots\\lang-ar-tab-008.png"
+          },
+          {
+            "n": 9,
+            "tag": "a",
+            "role": "button",
+            "text": "راسلني عبر البريد الإلكتروني",
+            "href": "mailto:nouranas852@gmail.com?subject=%D9%85%D8%B4%D8%B1%D9%88%D8%B9%20%D9%84%D8%B4%D8%B1%D9%83%D8%AA%D9%8A",
+            "rect": {
+              "x": 952,
+              "y": 635,
+              "w": 251,
+              "h": 59
+            },
+            "shot": "wcag-audit\\shots\\lang-ar-tab-009.png"
+          },
+          {
+            "n": 10,
+            "tag": "button",
+            "role": "tab",
+            "text": "الكل 4",
+            "href": null,
+            "rect": {
+              "x": 1127,
+              "y": 422,
+              "w": 71,
+              "h": 29
+            },
+            "shot": "wcag-audit\\shots\\lang-ar-tab-010.png"
+          },
+          {
+            "n": 11,
+            "tag": "div",
+            "role": "tabpanel",
+            "text": "10.2026 الدولية منشور موقع للشركة يعرض خدماتها ومشاريعها الس",
+            "href": null,
+            "rect": {
+              "x": 77,
+              "y": 345,
+              "w": 1126,
+              "h": 430
+            },
+            "shot": "wcag-audit\\shots\\lang-ar-tab-011.png"
+          },
+          {
+            "n": 12,
+            "tag": "a",
+            "role": "button",
+            "text": "زيارة ieco.com.ly",
+            "href": "https://ieco.com.ly",
+            "rect": {
+              "x": 1048,
+              "y": 537,
+              "w": 143,
+              "h": 32
+            },
+            "shot": "wcag-audit\\shots\\lang-ar-tab-012.png"
+          },
+          {
+            "n": 13,
+            "tag": "a",
+            "role": "button",
+            "text": "زيارة treco-libya.com",
+            "href": "https://www.treco-libya.com",
+            "rect": {
+              "x": 449,
+              "y": 537,
+              "w": 171,
+              "h": 32
+            },
+            "shot": "wcag-audit\\shots\\lang-ar-tab-013.png"
+          },
+          {
+            "n": 14,
+            "tag": "a",
+            "role": "button",
+            "text": "راسلني على واتساب",
+            "href": "https://wa.me/218928242311?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D9%86%D9%88%D8%B1%D8%8C%20%D8%A3%D9%88%D8%AF%20%D8%A7%D9%84%D8%AA%D8%AD%D8%AF%D8%AB%20%D8%B9%D9%86%20%D9%85%D8%B4%D8%B1%D9%88%D8%B9.",
+            "rect": {
+              "x": 990,
+              "y": 562,
+              "w": 213,
+              "h": 59
+            },
+            "shot": "wcag-audit\\shots\\lang-ar-tab-014.png"
+          }
+        ],
+        "invisible": [],
+        "obscured": [],
+        "trap": null,
+        "navigated": null,
+        "unreachable": [],
+        "skipLink": true,
+        "firstStop": "a \"تخطَّ إلى المحتوى\""
+      },
+      "targets": [],
+      "reflow": {
+        "sideways": false,
+        "scrollWidth": 320,
+        "offenders": [],
+        "textLength": 1290,
+        "rotateMessage": false,
+        "shot": "wcag-audit\\shots\\lang-ar-320.png"
+      },
+      "zoom": {
+        "sideways": false,
+        "scrollWidth": 640,
+        "offenders": [],
+        "textLength": 1354,
+        "rotateMessage": false,
+        "shot": "wcag-audit\\shots\\lang-ar-zoom200.png"
+      },
+      "orientation": {
+        "sideways": false,
+        "scrollWidth": 844,
+        "offenders": [],
+        "textLength": 1354,
+        "rotateMessage": false,
+        "shot": "wcag-audit\\shots\\lang-ar-landscape.png"
+      },
+      "spacing": {
+        "clipped": [],
+        "shot": "wcag-audit\\shots\\lang-ar-spacing.png"
+      }
+    }
+  ],
+  "navOrder": [],
+  "help": [
+    {
+      "path": "/?lang=en",
+      "help": [
+        "Contact (header)",
+        "Contact me via email (body)"
+      ]
+    },
+    {
+      "path": "/?lang=ar",
+      "help": [
+        "تواصل (header)"
+      ]
+    }
+  ]
+}

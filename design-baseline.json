@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 2,
+  "date": "2026-12-03",
+  "url": "http://localhost:5174/",
+  "designScore": "A",
+  "aiSlopScore": "A-",
+  "categoryGrades": {
+    "hierarchy": "A",
+    "typography": "A",
+    "spacing": "A",
+    "color": "A-",
+    "interaction": "A",
+    "responsive": "A",
+    "content": "A",
+    "aiSlop": "A-",
+    "motion": "A",
+    "performance": "A"
+  },
+  "findings": [
+    { "id": "FINDING-101", "title": "Arabic text in mono slots (role line, card labels, footer) fell back to a system monospace", "impact": "high", "category": "typography", "status": "fixed-verified" },
+    { "id": "FINDING-102", "title": "\"C#\" rendered as \"#C\" in Arabic text and badges", "impact": "high", "category": "content", "status": "fixed-verified" },
+    { "id": "FINDING-007", "title": "Light muted-foreground is warm maroon against cool neutrals", "impact": "medium", "category": "color", "status": "deferred" },
+    { "id": "FINDING-103", "title": "Work filter tabs 29px tall on desktop (44px on touch)", "impact": "polish", "category": "interaction", "status": "deferred" },
+    { "id": "FINDING-010", "title": "Em-dash placeholder dates on application cards", "impact": "polish", "category": "content", "status": "deferred" },
+    { "id": "FINDING-104", "title": "Tracked mono eyebrow above the name reads as a template kicker", "impact": "polish", "category": "aiSlop", "status": "deferred" },
+    { "id": "FINDING-105", "title": "Section labels stay Latin dot-matrix on the Arabic page", "impact": "polish", "category": "content", "status": "deferred" },
+    { "id": "FINDING-106", "title": "Every section uses the same scroll entrance", "impact": "polish", "category": "motion", "status": "deferred (requested by owner)" }
+  ]
+}

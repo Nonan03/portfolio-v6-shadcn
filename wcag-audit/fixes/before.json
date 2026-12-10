@@ -1,0 +1,66 @@
+{
+  "tab-en": [
+    "Skip to content",
+    "Nour Elfitouri, back to top",
+    "Index",
+    "About",
+    "Work",
+    "Contact",
+    "التبديل إلى العربية",
+    "Switch to dark mode",
+    "Contact me via email",
+    "DIV",
+    "Skip to content NE . Index About Work Co"
+  ],
+  "tab-ar": [
+    "تخطَّ إلى المحتوى",
+    "نور الفيتوري، العودة إلى الأعلى",
+    "الرئيسية",
+    "نبذة",
+    "أعمالي",
+    "تواصل",
+    "Switch to English",
+    "التبديل إلى الوضع الداكن",
+    "راسلني عبر البريد الإلكتروني",
+    "DIV",
+    "تخطَّ إلى المحتوى NE . الرئيسية نبذة أعم"
+  ],
+  "reflow-en": {
+    "pageWidth": 325,
+    "viewport": 320
+  },
+  "reflow-ar": {
+    "pageWidth": 320,
+    "viewport": 320
+  },
+  "obscured": {
+    "focused": "All 4",
+    "focusTop": 433,
+    "headerBottom": 76,
+    "hidden": false
+  },
+  "names-en": {
+    "logo": {
+      "visible": "NE.",
+      "name": "Nour Elfitouri, back to top",
+      "tree": "- link \"Nour Elfitouri, back to top\":\n  - /url: \"#index\"\n  - text: NE ."
+    },
+    "lang": {
+      "visible": "ع",
+      "name": "التبديل إلى العربية",
+      "tree": "- button \"التبديل إلى العربية\": ع"
+    }
+  },
+  "names-ar": {
+    "logo": {
+      "visible": "NE.",
+      "name": "نور الفيتوري، العودة إلى الأعلى",
+      "tree": "- link \"نور الفيتوري، العودة إلى الأعلى\":\n  - /url: \"#index\"\n  - text: NE ."
+    },
+    "lang": {
+      "visible": "EN",
+      "name": "Switch to English",
+      "tree": "- button \"Switch to English\": EN"
+    }
+  }
+}

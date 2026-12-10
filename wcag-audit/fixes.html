@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>WCAG fixes: before and after</title>
+<style>
+  :root { --red: #c70036; --green: #0a7d3b; --ink: #1d1d1f; --muted: #5b5b60; --line: #e3e3e6; }
+  * { box-sizing: border-box; }
+  body { margin: 0; padding: 40px; font: 16px/1.5 system-ui, "Segoe UI", sans-serif; color: var(--ink); background: #f6f6f7; }
+  h1 { margin: 0 0 4px; font-size: 28px; }
+  .sub { margin: 0 0 28px; color: var(--muted); }
+  .summary { display: flex; gap: 12px; margin-bottom: 28px; flex-wrap: wrap; }
+  .pill { padding: 8px 14px; border-radius: 999px; background: #fff; border: 1px solid var(--line); font-weight: 600; }
+  .pill b { color: var(--green); }
+  table { width: 100%; border-collapse: collapse; background: #fff; border: 1px solid var(--line); border-radius: 12px; overflow: hidden; }
+  th, td { padding: 18px; border-bottom: 1px solid var(--line); vertical-align: top; text-align: left; }
+  th { background: #1d1d1f; color: #fff; font-size: 14px; letter-spacing: .02em; }
+  tr:last-child td { border-bottom: 0; }
+  td.num { font-size: 22px; font-weight: 800; color: var(--muted); width: 40px; }
+  .crit { font-weight: 700; font-size: 17px; }
+  .problem { margin: 6px 0 0; color: var(--muted); }
+  .tag { display: inline-block; margin-bottom: 8px; padding: 2px 10px; border-radius: 6px; font: 700 13px system-ui; color: #fff; }
+  .tag.before { background: var(--red); } .tag.after { background: var(--green); }
+  img { display: block; width: 100%; border: 1px solid var(--line); border-radius: 8px; }
+  .narrow img { max-width: 260px; }
+  ol { margin: 0; padding-inline-start: 22px; font-size: 14px; }
+  ol li.miss { color: var(--red); font-weight: 600; }
+  ol li.new { color: var(--green); font-weight: 600; }
+  .names { width: 100%; border: 0; font-size: 14px; }
+  .names td { padding: 6px 8px; border-bottom: 1px solid var(--line); }
+  .bad { color: var(--red); font-weight: 600; } .good { color: var(--green); font-weight: 600; }
+  .fix { font-size: 14px; }
+  .fix code { background: #f0f0f2; padding: 1px 5px; border-radius: 4px; font-size: 13px; }
+  .note { font-size: 13px; color: var(--muted); margin-top: 8px; }
+  td.col { width: 30%; }
+</style>
+</head>
+<body>
+<h1>WCAG fixes: before and after</h1>
+<p class="sub">Portfolio v6-shadcn · audited 2026-12-05 · English and Arabic pages · same window size and moment in every pair</p>
+
+<div class="summary">
+  <span class="pill">Fails before: 4</span>
+  <span class="pill">Fails after: <b>0</b></span>
+  <span class="pill">Extra fix found on the re-check: 1</span>
+</div>
+
+<table>
+  <tr><th>#</th><th>Rule and problem</th><th>Before</th><th>After</th><th>What I changed</th></tr>
+
+  <tr>
+    <td class="num">1</td>
+    <td>
+      <div class="crit">1.4.10 Reflow</div>
+      <p class="problem">On a 320 px phone screen the English page was 325 px wide: the WhatsApp button ran past the right edge, so the page scrolled sideways.</p>
+    </td>
+    <td class="narrow"><span class="tag before">BEFORE · 325 px wide</span><img src="fixes/before-reflow-en.png" alt="At 320 px the WhatsApp button crosses the green screen edge"><p class="note">Green line = edge of the screen. The button crosses it.</p></td>
+    <td class="narrow"><span class="tag after">AFTER · 320 px wide</span><img src="fixes/after-reflow-en.png" alt="At 320 px the WhatsApp button wraps to two lines and fits"><p class="note">The button wraps onto two lines and fits.</p></td>
+    <td class="fix">The two big buttons may now wrap and never grow wider than the screen (<code>Contact.jsx</code>, <code>Hero.jsx</code>). The Work filter tabs were 0.6 px too wide as well, so they got less side padding on phones (<code>Work.jsx</code>). The Arabic dot heading also shrinks to fit (<code>index.css</code>, <code>DotBoard.jsx</code>).</td>
+  </tr>
+
+  <tr>
+    <td class="num">2</td>
+    <td>
+      <div class="crit">2.1.1 Keyboard</div>
+      <p class="problem">With only the Tab key, you could not reach the Work tabs, the "Visit" links or the WhatsApp button. Hidden sections were skipped until you scrolled to them with a mouse.</p>
+    </td>
+    <td>
+      <span class="tag before">BEFORE · 10 stops, then back to the top</span>
+      <ol>
+        <li>Skip to content</li><li>NE. (logo)</li><li>Index</li><li>About</li><li>Work</li><li>Contact</li>
+        <li>ع (language)</li><li>Theme</li><li>Contact me via email</li><li>Work panel</li>
+        <li class="miss">↺ back to "Skip to content"</li>
+      </ol>
+      <p class="note">Never reached: All / Websites / Applications, Visit ieco.com.ly, Visit treco-libya.com, Message me on WhatsApp. Same in Arabic.</p>
+    </td>
+    <td>
+      <span class="tag after">AFTER · all 14 stops</span>
+      <img src="fixes/after-keyboard.png" alt="WhatsApp button focused after tabbing from the top of the page">
+      <p class="note">Tabbing from the top now reaches the WhatsApp button (red box). New stops: <b>All tab, Visit ieco.com.ly, Visit treco-libya.com, Message me on WhatsApp</b>. Same in Arabic.</p>
+    </td>
+    <td class="fix">Sections waiting to fade in are now hidden with opacity only, so the keyboard can still reach them. When focus lands in one, it appears at once (<code>useScrollReveal.js</code>).</td>
+  </tr>
+
+  <tr>
+    <td class="num">3</td>
+    <td>
+      <div class="crit">2.4.11 Focus Not Obscured</div>
+      <p class="problem">When Tab moved to the "All" filter tab, the page glided there slowly. At that moment the focused item was still off the screen, so a keyboard user could not see where they were.</p>
+    </td>
+    <td><span class="tag before">BEFORE · focus 297 px below the screen</span><img src="fixes/before-obscured.png" alt="Focus is on the All tab but the tab is below the visible screen"><p class="note">Captured 120 ms after pressing Tab.</p></td>
+    <td><span class="tag after">AFTER · focus on screen at once</span><img src="fixes/after-obscured.png" alt="The All tab is on screen with a red box around it"><p class="note">Same moment, 120 ms after Tab. The "All" tab (red box) is already in view.</p></td>
+    <td class="fix">When you press Tab, the page jumps to the focused item instead of gliding. Mouse users keep the smooth glide (<code>App.jsx</code>, <code>index.css</code>). The rule needed <code>!important</code>, because the GSAP animation library keeps setting the glide back.</td>
+  </tr>
+
+  <tr>
+    <td class="num">4</td>
+    <td>
+      <div class="crit">2.5.3 Label in Name</div>
+      <p class="problem">A screen reader read out names that did not contain the text on screen. A voice-control user saying "click NE" or "click EN" got no match.</p>
+    </td>
+    <td>
+      <span class="tag before">BEFORE · what a screen reader says</span>
+      <table class="names">
+        <tr><td>Shows "NE."</td><td class="bad">"Nour Elfitouri, back to top"</td></tr>
+        <tr><td>Shows "ع"</td><td class="bad">"التبديل إلى العربية"</td></tr>
+        <tr><td>Shows "EN"</td><td class="bad">"Switch to English"</td></tr>
+      </table>
+    </td>
+    <td>
+      <span class="tag after">AFTER · what a screen reader says</span>
+      <table class="names">
+        <tr><td>Shows "NE."</td><td class="good">"NE. Nour Elfitouri, back to top"</td></tr>
+        <tr><td>Shows "ع"</td><td class="good">"ع التبديل إلى العربية"</td></tr>
+        <tr><td>Shows "EN"</td><td class="good">"EN Switch to English"</td></tr>
+      </table>
+      <p class="note">The Arabic page reads "NE. نور الفيتوري، العودة إلى الأعلى" for the logo.</p>
+    </td>
+    <td class="fix">The hidden <code>aria-label</code>s were replaced with screen-reader-only text after the visible letters, so the spoken name starts with what you see (<code>Header.jsx</code>).</td>
+  </tr>
+
+  <tr>
+    <td class="num">+</td>
+    <td>
+      <div class="crit">2.4.7 Focus Visible (found on the re-check)</div>
+      <p class="problem">The Work card panel can take keyboard focus but showed no outline when it did.</p>
+    </td>
+    <td><span class="tag before">BEFORE</span><p class="note">No outline at all: the audit flagged it as "invisible focus".</p></td>
+    <td><span class="tag after">AFTER</span><p class="note">A red outline around the cards when they have keyboard focus. The final audit reports 0 invisible focus stops.</p></td>
+    <td class="fix">A focus outline in the brand red (<code>Work.jsx</code>).</td>
+  </tr>
+</table>
+
+<p class="note" style="margin-top:20px">Final audit (<code>wcag-audit/results.json</code>), both pages: 14 of 14 Tab stops reached, 0 focus stops hidden, 0 invisible focus, 320 px wide at 320 px, 0 label-in-name problems. axe still lists colour contrast on text that is fading in at the moment it checks (different colours on every run). The site's real text colours measure 6:1 to 14:1, well above the 4.5:1 minimum.</p>
+</body>
+</html>

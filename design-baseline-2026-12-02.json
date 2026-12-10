@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 2,
+  "date": "2026-12-02",
+  "url": "http://localhost:5173/",
+  "designScore": "B+",
+  "aiSlopScore": "B",
+  "categoryGrades": {
+    "hierarchy": "A",
+    "typography": "B",
+    "spacing": "A",
+    "color": "B",
+    "interaction": "B+",
+    "responsive": "A",
+    "content": "A-",
+    "aiSlop": "B",
+    "motion": "A",
+    "performance": "A"
+  },
+  "findings": [
+    { "id": "FINDING-005", "title": "Touch targets under 44px (filter tabs, copy button, email link)", "impact": "medium", "category": "interaction" },
+    { "id": "FINDING-006", "title": "Tags and meta labels under 12px", "impact": "medium", "category": "typography" },
+    { "id": "FINDING-007", "title": "Light muted-foreground is warm maroon against cool neutrals", "impact": "medium", "category": "color" },
+    { "id": "FINDING-008", "title": "Dark-mode CTA loses brand crimson (primary is near-white)", "impact": "medium", "category": "color" },
+    { "id": "FINDING-009", "title": "Letter-spacing on lowercase body text", "impact": "polish", "category": "typography" },
+    { "id": "FINDING-010", "title": "Em-dash placeholder dates on project cards", "impact": "polish", "category": "content" },
+    { "id": "FINDING-011", "title": "Duplicate @theme inline and @layer base blocks", "impact": "polish", "category": "spacing" }
+  ]
+}

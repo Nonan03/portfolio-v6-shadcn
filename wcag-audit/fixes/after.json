@@ -1,0 +1,74 @@
+{
+  "tab-en": [
+    "Skip to content",
+    "NE . Nour Elfitouri, back to top",
+    "Index",
+    "About",
+    "Work",
+    "Contact",
+    "ع التبديل إلى العربية",
+    "Switch to dark mode",
+    "Contact me via email",
+    "All 4",
+    "10.2026 IECO LIVE Company website presen",
+    "Visit ieco.com.ly",
+    "Visit treco-libya.com",
+    "Message me on WhatsApp",
+    "Skip to content NE . Nour Elfitouri, bac"
+  ],
+  "tab-ar": [
+    "تخطَّ إلى المحتوى",
+    "NE . نور الفيتوري، العودة إلى الأعلى",
+    "الرئيسية",
+    "نبذة",
+    "أعمالي",
+    "تواصل",
+    "EN Switch to English",
+    "التبديل إلى الوضع الداكن",
+    "راسلني عبر البريد الإلكتروني",
+    "الكل 4",
+    "10.2026 الدولية منشور موقع للشركة يعرض خ",
+    "زيارة ieco.com.ly",
+    "زيارة treco-libya.com",
+    "راسلني على واتساب",
+    "تخطَّ إلى المحتوى NE . نور الفيتوري، الع"
+  ],
+  "reflow-en": {
+    "pageWidth": 320,
+    "viewport": 320
+  },
+  "reflow-ar": {
+    "pageWidth": 320,
+    "viewport": 320
+  },
+  "obscured": {
+    "focused": "All 4",
+    "focusTop": 422,
+    "headerBottom": 76,
+    "hidden": false
+  },
+  "names-en": {
+    "logo": {
+      "visible": "NE.NourElfitouri,backtotop",
+      "name": null,
+      "tree": "- link \"NE . Nour Elfitouri, back to top\":\n  - /url: \"#index\""
+    },
+    "lang": {
+      "visible": "عالتبديلإلىالعربية",
+      "name": null,
+      "tree": "- button \"ع التبديل إلى العربية\""
+    }
+  },
+  "names-ar": {
+    "logo": {
+      "visible": "NE.نورالفيتوري،العودةإلىالأعلى",
+      "name": null,
+      "tree": "- link \"NE . نور الفيتوري، العودة إلى الأعلى\":\n  - /url: \"#index\""
+    },
+    "lang": {
+      "visible": "ENSwitchtoEnglish",
+      "name": null,
+      "tree": "- button \"EN Switch to English\""
+    }
+  }
+}
