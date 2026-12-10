@@ -106,7 +106,7 @@ function MobileMenu({ active }) {
       </SheetTrigger>
       <SheetContent side={lang === "ar" ? "left" : "right"} className="bg-background">
         <SheetHeader className="pt-6">
-          <SheetTitle className="text-xl font-bold tracking-wide">NE<span className="text-brand">.</span></SheetTitle>
+          <SheetTitle dir="ltr" className="text-xl font-bold tracking-wide">NE<span className="text-brand">.</span></SheetTitle>
           <SheetDescription>{t.role} · <span className="whitespace-nowrap">{t.place}</span></SheetDescription>
         </SheetHeader>
         <nav aria-label={t.sections} className="flex flex-col gap-1 px-4">
@@ -144,7 +144,7 @@ export default function Header({ active }) {
   const { t } = useLang();
   return (
     <header className="bar">
-      <a className="-mx-1.5 hidden min-h-11 items-center px-1.5 text-lg font-bold tracking-wider text-foreground min-[360px]:inline-flex" href="#index">
+      <a dir="ltr" className="-mx-1.5 hidden min-h-11 items-center px-1.5 text-lg font-bold tracking-wider text-foreground min-[360px]:inline-flex" href="#index">
         NE<span className="text-brand">.</span><span className="sr-only"> {t.home}</span>
       </a>
       <span className="mx-1.5 hidden h-[22px] w-px bg-border min-[360px]:block" aria-hidden="true" />
